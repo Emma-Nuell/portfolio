@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* ——————————————————————————————————————————————
+   Design Tokens — mapped to Tailwind v4 utilities
+   bg-ink, text-copper, font-display, etc.
+   —————————————————————————————————————————————— */
+@theme {
+  --color-ink: #0B132B;
+  --color-surface: #141C35;
+  --color-surface-hover: #1C2645;
+  --color-paper: #EDEDE9;
+  --color-copper: #C97B3D;
+  --color-copper-light: #D4934F;
+  --color-signal: #3EB489;
+  --color-muted: #8A93AC;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* ——— Global base ——— */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-copper);
+  color: var(--color-ink);
+}
+
+/* ——— Signal LED pulse ——— */
+@keyframes pulse-signal {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 4px var(--color-signal);
+  }
+  50% {
+    opacity: 0.6;
+    box-shadow: 0 0 12px var(--color-signal);
+  }
+}
+
+.signal-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-signal);
+  animation: pulse-signal 2s ease-in-out infinite;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* ——— Copper glow for CTAs ——— */
+.glow-copper {
+  box-shadow: 0 0 20px rgba(201, 123, 61, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+.glow-copper:hover {
+  box-shadow: 0 0 30px rgba(201, 123, 61, 0.5);
+}
+
+/* ——— Scrollbar ——— */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-copper);
+}
+
+/* ——— Reduced motion ——— */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .signal-dot {
+    animation: none;
+  }
+}
