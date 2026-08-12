@@ -18,12 +18,20 @@ import hack3 from '../assets/hackathon/screenshot3.png'
 import hack4 from '../assets/hackathon/screenshot4.png'
 import hack5 from '../assets/hackathon/screenshot5.png'
 
-// ——— Freelance (placeholder images — swap with real screenshots) ———
-import freelance1 from '../assets/freelance/screenshot1.png'
-import freelance2 from '../assets/freelance/screenshot2.png'
-import freelance3 from '../assets/freelance/screenshot3.png'
-import freelance4 from '../assets/freelance/screenshot4.png'
-import freelance5 from '../assets/freelance/screenshot5.png'
+// ——— Freelance (real screenshots) ———
+const freelanceImages = [
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544328/jw72wxlewsb5erqq4drr.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544331/bti6rpivq0g5y3jl6ldr.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544330/iyejqrmjxsbvcweqoyy9.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544331/yg6oocacm1xdfe2t68o4.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544331/mizn6otqjk0mcikxhyve.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544329/djshkligfhvuhpy0wzjk.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544331/cdkjt3lmkf1ba5ietjym.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544329/ixpnuhqpnurxg3ff5m6n.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544329/vf6ytrxp5nmufvva1fqp.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544328/duwpbegqww9yopwetkrk.png",
+  "https://res.cloudinary.com/dtamm3ss1/image/upload/v1786544328/cleeymbfbx09grho7cva.png"
+];
 
 export const projects = [
   {
@@ -91,6 +99,6 @@ export const projects = [
       "I scoped each project independently, chose the right tools for the job, and delivered end-to-end. For web clients, that meant React frontends with Node.js/Express backends, MongoDB or MySQL for data, and third-party integrations like payment gateways and cloud storage. For embedded projects, it meant ESP32 or Arduino firmware, sensor calibration, and reliable wireless communication. Every project included deployment, testing, and handoff documentation. McLily — one of the earliest client builds — was a fully functional e-commerce site that sharpened the same skills I later used to build Cartsy.",
     result:
       "Multiple client projects delivered and running in production. Built a reputation for handling the full scope — from design handoff to deployment — whether the deliverable was a website, a booking system, or a piece of hardware.",
-    images: [freelance1, freelance2, freelance3, freelance4, freelance5],
+    images: freelanceImages,
   },
-]
+] 
