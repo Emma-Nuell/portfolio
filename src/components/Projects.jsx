@@ -1,29 +1,23 @@
-import { motion } from 'framer-motion'
-import { projects } from '../data/projects'
-import ProjectCard from './ProjectCard'
+import AdditionalWork from './AdditionalWork'
+import CartsyCaseStudy from './CartsyCaseStudy'
+import CeresVeraCaseStudy from './CeresVeraCaseStudy'
+import WheelchairCaseStudy from './WheelchairCaseStudy'
 
 export default function Projects() {
   return (
-    <section id="work" className="py-24 md:py-32">
+    <section id="work" className="story-work">
       <div className="max-w-7xl mx-auto px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.6 }}
-        >
-          <p className="font-mono text-sm text-copper tracking-widest mb-3">
-            SELECTED WORK
-          </p>
-          <h2 className="font-display font-bold text-3xl md:text-4xl text-paper mb-16">
-            Things I&rsquo;ve built
-          </h2>
-        </motion.div>
-
-        <div className="flex flex-col gap-28">
-          {projects.map((project, index) => (
-            <ProjectCard key={project.id} project={project} index={index} />
-          ))}
+        <h2 className="story-work-title">Selected work</h2>
+        <nav className="work-index" aria-label="Selected projects">
+          <a href="#project-cartsy">Cartsy</a>
+          <a href="#project-wheelchair">Wheelchair</a>
+          <a href="#project-ceresvera">CeresVera</a>
+        </nav>
+        <CartsyCaseStudy />
+        <div className="flex flex-col gap-20 md:gap-28 pt-20 md:pt-28">
+          <WheelchairCaseStudy />
+          <CeresVeraCaseStudy />
+          <AdditionalWork />
         </div>
       </div>
     </section>

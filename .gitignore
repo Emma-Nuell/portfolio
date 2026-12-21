@@ -12,6 +12,15 @@ dist
 dist-ssr
 *.local
 
+# Original media and duplicate résumé kept locally
+/CV_OkoyeMcpaul.pdf
+/src/assets/cartsy/Screenshot[1-5].png
+/src/assets/freelance/
+/src/assets/hackathon/screenshot[1-5].png
+/src/assets/wheelchair/glove.jpg
+/src/assets/wheelchair/wheelchair_*.jpg
+/public/icons.svg
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

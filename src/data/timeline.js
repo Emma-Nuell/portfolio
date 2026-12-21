@@ -56,6 +56,14 @@ export const timeline = [
     org: null,
     description:
       'Completed Huawei Datacom and AI certifications. Built the gesture-controlled wheelchair. Placed 3rd at the Interswitch hackathon with CeresVera.',
+    isCurrent: false,
+  },
+  {
+    year: '2024–Present',
+    title: 'Founder & Full-Stack Developer',
+    org: 'Cartsy',
+    description:
+      'Founded a campus marketplace and built the customer and seller tools. The platform reached 300+ users in about five months and has expanded into event ticketing.',
     isCurrent: true,
   },
 ]

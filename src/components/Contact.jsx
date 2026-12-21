@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
-import { Mail, FileDown } from 'lucide-react'
+import { Mail } from 'lucide-react'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
+import ResumeLink from './ResumeLink'
 
 const links = [
   {
@@ -27,6 +28,7 @@ export default function Contact() {
     <section id="contact" className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
+          className="motion-reveal"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
@@ -66,15 +68,7 @@ export default function Contact() {
             })}
           </div>
 
-          {/* Résumé download */}
-          <a
-            href="/resume.pdf"
-            download
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-copper text-ink font-display font-semibold rounded-lg glow-copper hover:bg-copper-light transition-colors duration-200"
-          >
-            <FileDown size={18} />
-            Download Résumé
-          </a>
+          <ResumeLink className="story-button story-button-primary" />
         </motion.div>
       </div>
     </section>

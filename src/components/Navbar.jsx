@@ -38,7 +38,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <a
-          href="#"
+          href="#hero"
+          aria-label="McPaul Okoye, home"
           className="font-display font-bold text-xl text-paper tracking-tight"
         >
           MO<span className="text-copper">.</span>
@@ -62,6 +63,7 @@ export default function Navbar() {
           className="md:hidden text-paper p-1"
           onClick={() => setMobileOpen((v) => !v)}
           aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
         </button>

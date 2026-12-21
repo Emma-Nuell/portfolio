@@ -6,6 +6,7 @@ export default function Stack() {
     <section id="stack" className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
+          className="motion-reveal"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
@@ -27,7 +28,7 @@ export default function Stack() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: groupIndex * 0.08 }}
-              className="p-6 rounded-xl bg-surface/40 border border-surface hover:border-surface-hover transition-colors"
+              className="motion-reveal p-6 rounded-xl bg-surface/40 border border-surface hover:border-surface-hover transition-colors"
             >
               <h3 className="font-display font-semibold text-base text-paper mb-4">
                 {group.category}

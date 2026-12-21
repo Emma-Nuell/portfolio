@@ -1,7 +1,7 @@
 export const stack = [
   {
     category: 'Frontend',
-    items: ['React', 'JavaScript', 'TypeScript', 'HTML / CSS', 'React Router', 'Figma'],
+    items: ['React', 'JavaScript', 'HTML / CSS', 'React Router', 'Figma'],
   },
   {
     category: 'Backend',
@@ -17,6 +17,6 @@ export const stack = [
   },
   {
     category: 'Familiar',
-    items: ['Next.js', 'Docker', 'AWS', 'React Native'],
+    items: ['TypeScript', 'Next.js', 'Docker', 'AWS', 'React Native'],
   },
 ]

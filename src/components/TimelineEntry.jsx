@@ -2,12 +2,12 @@ import { motion } from 'framer-motion'
 
 export default function TimelineEntry({ entry, index }) {
   return (
-    <motion.div
-      className="relative flex gap-6 md:gap-8"
+    <motion.li
+      className="motion-reveal relative flex gap-6 md:gap-8"
       initial={{ opacity: 0, x: -20 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, margin: '-40px' }}
-      transition={{ duration: 0.5, delay: index * 0.08 }}
+      transition={{ duration: 0.45, delay: Math.min(index * 0.04, 0.18) }}
     >
       {/* Dot on the timeline line */}
       <div className="absolute -left-8 md:-left-10 top-1.5 flex-shrink-0">
@@ -19,7 +19,7 @@ export default function TimelineEntry({ entry, index }) {
           }`}
         >
           {entry.isCurrent && (
-            <div className="w-2 h-2 rounded-full bg-signal animate-pulse" />
+            <div className="w-2 h-2 rounded-full bg-signal motion-safe:animate-pulse" />
           )}
         </div>
       </div>
@@ -46,6 +46,6 @@ export default function TimelineEntry({ entry, index }) {
           {entry.description}
         </p>
       </div>
-    </motion.div>
+    </motion.li>
   )
 }
